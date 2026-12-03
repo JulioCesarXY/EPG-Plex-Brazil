@@ -672,10 +672,6 @@
     <display-name>Strongman Champions</display-name>
     <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F80fb7204-c306-4759-a0d7-c4e829650c22%2FStrongmanChampionsLeague_Channel-Logo-Light-1500px.png" />
   </channel>
-  <channel id="pickletv">
-    <display-name>PickleTV</display-name>
-    <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F6b1c4bff-1077-4ba0-a8d6-f4c39365f126%2FPickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png" />
-  </channel>
   <channel id="tennis-tv">
     <display-name>Tennis TV</display-name>
     <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fb0aa99bd-2d1a-4823-a864-7b0fa0d60613%2Ftennis_white_logo.png" />
@@ -828,10 +824,6 @@
     <display-name>SLOPES</display-name>
     <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fa8716411-7f01-4f8b-bde3-e8390a6d14ce%2FSLOPES_logo_dark.png" />
   </channel>
-  <channel id="overtime">
-    <display-name>Overtime</display-name>
-    <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9601711e-66df-4bdb-ae7a-611b8673b90a%2FLight_Logo_LGrdx.png" />
-  </channel>
   <channel id="swac-tv">
     <display-name>SWAC TV</display-name>
     <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F45a49345-6902-4cf0-8b4b-d6c6fa73d191%2FSWAC_WHT_LETTERSLogo.png" />
@@ -843,10 +835,6 @@
   <channel id="fuel-tv-4">
     <display-name>FUEL TV</display-name>
     <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2F6%2Fepg%2Fchannels%2Flogos%2Fgracenote%2F6d37acb509ed72b6cc59cdb32828cbc0.png" />
-  </channel>
-  <channel id="fight-network">
-    <display-name>Fight Network</display-name>
-    <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Ff%2Fepg%2Fchannels%2Flogos%2Fgracenote%2Ff6e88714b4dae6026720d36ad9de611f.png" />
   </channel>
   <channel id="swerve-womens-sports">
     <display-name>Swerve Women&amp;#x27;s Sports</display-name>
@@ -1516,10 +1504,6 @@
     <display-name>Tony Robbins Network</display-name>
     <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fd3bbdbf1-c83d-4b89-9a0b-e6322d6597fe%2FTRN_Light_Logo_1500X1000.png" />
   </channel>
-  <channel id="growthday-network">
-    <display-name>GrowthDay Network</display-name>
-    <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fb2cf9ac1-5403-4568-b5d5-23f4629f4e71%2FGrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png" />
-  </channel>
   <channel id="the-bold-and-the-beautiful">
     <display-name>The Bold and the Beautiful</display-name>
     <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F761a81a4-bd1e-4250-a143-d5f7359414fd%2FThe_Bold_And_The_Beautiful_TT_WHT_RDX.png" />
@@ -1579,10 +1563,6 @@
   <channel id="classic-family-feud">
     <display-name>Classic Family Feud</display-name>
     <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F4a755121-3503-4036-9727-5a301db01c17%2FPlex_Classic_Family_Feud_Logo_1500x1000-Full_Color_-_Patty_Gopez.png" />
-  </channel>
-  <channel id="gametvgo-2">
-    <display-name>GameTVGO</display-name>
-    <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2F8%2Fepg%2Fchannels%2Flogos%2Fgracenote%2F8c3aad2c9b28628409cee12512aecb32.png" />
   </channel>
   <channel id="cnn-originals">
     <display-name>CNN Originals</display-name>
@@ -2428,10 +2408,6 @@
     <display-name>FreeTV Drama</display-name>
     <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F46ce7754-f528-420b-b905-5a4ce8c8bd33%2FFreeTVDrama_Circle_1500x1000_-_Ralph_Campillo.png" />
   </channel>
-  <channel id="un-tv">
-    <display-name>ÚN TV</display-name>
-    <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fe2392026-a01b-4e8e-a972-c2fc26f591cf%2FCONDISTA-UN_TV-1500X1000.png" />
-  </channel>
   <channel id="comercio-tv-2">
     <display-name>Comercio TV</display-name>
     <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Ffd19e64d-ee51-48c3-952d-150a57059957%2FcomercioLight_Logo__1__BLUE.png" />
@@ -2812,243 +2788,219 @@
     <display-name>VR+</display-name>
     <icon src="https://images.plex.tv/photo?size=large-1920&amp;amp;scale=1&amp;amp;url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fcd4c6347-92c4-4381-9d09-b8d38d9729de%2F1500x1000_-_white_logo_VR__Juan_M_Velasquez.png" />
   </channel>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="nfl-channel">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="nfl-channel">
     <title lang="pt">Buscar</title>
     <desc lang="pt">Horário/Status: TV ao vivo</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="hallmark-movies-and-more">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="hallmark-movies-and-more">
     <title lang="pt">Sob demanda</title>
     <desc lang="pt">Horário/Status: Descobrir</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="ghosts">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="ghosts">
     <title lang="pt">Minha mídia</title>
     <desc lang="pt">Horário/Status: Minhas listas</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="moviesphere">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="moviesphere">
     <title lang="pt">Entrar</title>
     <desc lang="pt">Horário/Status: Featured</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="sweet-escapes">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="sweet-escapes">
     <title lang="pt">Bingeworthy</title>
     <desc lang="pt">Horário/Status: Movies</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="american-pickers-plus-by-history">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="american-pickers-plus-by-history">
     <title lang="pt">True Crime</title>
     <desc lang="pt">Horário/Status: News</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="nbc-news-now">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="nbc-news-now">
     <title lang="pt">Sports</title>
     <desc lang="pt">Horário/Status: Reality</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="the-fbi-files">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="the-fbi-files">
     <title lang="pt">Classics</title>
     <desc lang="pt">Horário/Status: Adrenaline &amp;amp; Sci-Fi</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="home-cooking">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="home-cooking">
     <title lang="pt">Comedy</title>
     <desc lang="pt">Horário/Status: Daytime TV &amp;amp; Games</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="lifetime-holiday-movie-favorites">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="lifetime-holiday-movie-favorites">
     <title lang="pt">Explore</title>
     <desc lang="pt">Horário/Status: Food, Home &amp;amp; Culture</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="the-great-christmas-light-fight-on-places-and-spaces">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="the-great-christmas-light-fight-on-places-and-spaces">
     <title lang="pt">Kids &amp;amp; Family</title>
     <desc lang="pt">Horário/Status: En Español</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="at-the-movies">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="at-the-movies">
     <title lang="pt">Global</title>
     <desc lang="pt">Horário/Status: Music</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="stingray-holidayscapes">
-    <title lang="pt">12:30 AM</title>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="stingray-holidayscapes">
+    <title lang="pt">1:00 AM</title>
+    <desc lang="pt">Horário/Status: 1:30 AM</desc>
+  </programme>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="maverick-black-cinema">
+    <title lang="pt">2:00 AM</title>
     <desc lang="pt">Horário/Status: 1:00 AM</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="maverick-black-cinema">
-    <title lang="pt">1:30 AM</title>
-    <desc lang="pt">Horário/Status: 12:30 AM</desc>
-  </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="baywatch">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="baywatch">
     <title lang="pt">Featured</title>
     <desc lang="pt">Horário/Status: Canal de TV ao vivo favorito</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="cw-forever">
-    <title lang="pt">Power Rankings</title>
-    <desc lang="pt">Horário/Status: Faltam 29 min</desc>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="cw-forever">
+    <title lang="pt">Weekly Game Previews</title>
+    <desc lang="pt">Horário/Status: Faltam 2 h 34 min</desc>
   </programme>
-  <programme start="20261202190000 +0000" stop="20261202215300 +0000" channel="stories-by-amc-2">
-    <title lang="pt">Game of the Week</title>
-    <desc lang="pt">Horário/Status: 19:00 - 21:53</desc>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="stories-by-amc-2">
+    <title lang="pt">One Christmas Eve</title>
+    <desc lang="pt">Horário/Status: Faltam 9 min</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="stories-by-amc">
-    <title lang="pt">Our Italian Christmas Memories</title>
-    <desc lang="pt">Horário/Status: Faltam 43 min</desc>
+  <programme start="20261203191800 +0000" stop="20261203210000 +0000" channel="stories-by-amc">
+    <title lang="pt">The Christmas Parade</title>
+    <desc lang="pt">Horário/Status: 19:18 - 21:00</desc>
   </programme>
-  <programme start="20261202191400 +0000" stop="20261202205200 +0000" channel="ion-streaming">
-    <title lang="pt">A Song for Christmas</title>
-    <desc lang="pt">Horário/Status: 19:14 - 20:52</desc>
-  </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="bet-x-tyler-perry-drama">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="ion-streaming">
     <title lang="pt">Ghosts</title>
-    <desc lang="pt">Horário/Status: Faltam 6 min</desc>
+    <desc lang="pt">Horário/Status: Faltam 2 min</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="ion-mystery">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="bet-x-tyler-perry-drama">
     <title lang="pt">Novo</title>
     <desc lang="pt">Horário/Status: Ghosts</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="the-walking-dead-universe-2">
-    <title lang="pt">18:37 - 19:00</title>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="ion-mystery">
+    <title lang="pt">19:11 - 19:36</title>
     <desc lang="pt">Horário/Status: Novo</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="the-wicked-tuna-channel-2">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="the-walking-dead-universe-2">
     <title lang="pt">Novo</title>
     <desc lang="pt">Horário/Status: Ghosts</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="the-conners">
-    <title lang="pt">19:00 - 19:25</title>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="the-wicked-tuna-channel-2">
+    <title lang="pt">19:36 - 19:59</title>
     <desc lang="pt">Horário/Status: Novo</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="cw-gold">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="the-conners">
     <title lang="pt">Novo</title>
     <desc lang="pt">Horário/Status: Ghosts</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="teen-wolf-by-mgm">
-    <title lang="pt">19:25 - 19:48</title>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="cw-gold">
+    <title lang="pt">19:59 - 20:24</title>
     <desc lang="pt">Horário/Status: Novo</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="ion-plus-streaming">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="teen-wolf-by-mgm">
     <title lang="pt">Novo</title>
-    <desc lang="pt">Horário/Status: Blood Father</desc>
+    <desc lang="pt">Horário/Status: Why Did I Get Married?</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="acorn-tv-mysteries-2">
-    <title lang="pt">Faltam 87 min</title>
-    <desc lang="pt">Horário/Status: Giada&amp;#x27;s Holiday Handbook</desc>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="ion-plus-streaming">
+    <title lang="pt">Faltam 73 min</title>
+    <desc lang="pt">Horário/Status: Holiday Wars</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="britbox-mysteries">
-    <title lang="pt">Faltam 22 min</title>
-    <desc lang="pt">Horário/Status: Giada&amp;#x27;s Holiday Handbook</desc>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="acorn-tv-mysteries-2">
+    <title lang="pt">Faltam 8 min</title>
+    <desc lang="pt">Horário/Status: Holiday Wars</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="midsomer-murders">
-    <title lang="pt">18:52 - 19:15</title>
-    <desc lang="pt">Horário/Status: Giada&amp;#x27;s Holiday Handbook</desc>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="britbox-mysteries">
+    <title lang="pt">19:17 - 20:05</title>
+    <desc lang="pt">Horário/Status: Aussie Pickers</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="weeds-and-nurse-jackie">
-    <title lang="pt">19:15 - 19:40</title>
-    <desc lang="pt">Horário/Status: Storage Wars</desc>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="midsomer-murders">
+    <title lang="pt">Faltam 30 min</title>
+    <desc lang="pt">Horário/Status: Picker Sisters</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="vikings">
-    <title lang="pt">Faltam 12 min</title>
-    <desc lang="pt">Horário/Status: Storage Wars</desc>
-  </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="nikita">
-    <title lang="pt">18:43 - 19:08</title>
-    <desc lang="pt">Horário/Status: Storage Wars</desc>
-  </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="nash-bridges">
-    <title lang="pt">19:08 - 19:34</title>
-    <desc lang="pt">Horário/Status: Top Story With Tom Llamas</desc>
-  </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="heartland">
-    <title lang="pt">Faltam 29 min</title>
-    <desc lang="pt">Horário/Status: Novo</desc>
-  </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="property-brothers-channel">
-    <title lang="pt">Novo</title>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="weeds-and-nurse-jackie">
+    <title lang="pt">19:39 - 20:28</title>
     <desc lang="pt">Horário/Status: Hallie Jackson NOW</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="real-housewives-vault">
-    <title lang="pt">19:00 - 20:00</title>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="vikings">
+    <title lang="pt">Faltam 51 min</title>
     <desc lang="pt">Horário/Status: The FBI Files</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="murdoch-mysteries-2">
-    <title lang="pt">Faltam 20 min</title>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="nikita">
+    <title lang="pt">Faltam 38 min</title>
     <desc lang="pt">Horário/Status: The FBI Files</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="filmrise-british-tv">
-    <title lang="pt">18:51 - 19:54</title>
-    <desc lang="pt">Horário/Status: Trisha&amp;#x27;s Southern Kitchen</desc>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="nash-bridges">
+    <title lang="pt">19:47 - 20:50</title>
+    <desc lang="pt">Horário/Status: The Pioneer Woman</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="generation-drama">
-    <title lang="pt">Faltam 20 min</title>
-    <desc lang="pt">Horário/Status: Trisha&amp;#x27;s Southern Kitchen</desc>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="heartland">
+    <title lang="pt">Faltam 9 min</title>
+    <desc lang="pt">Horário/Status: The Pioneer Woman</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="nip-tuck">
-    <title lang="pt">18:51 - 19:16</title>
-    <desc lang="pt">Horário/Status: Trisha&amp;#x27;s Southern Kitchen</desc>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="property-brothers-channel">
+    <title lang="pt">19:18 - 19:43</title>
+    <desc lang="pt">Horário/Status: The Pioneer Woman</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="hersphere-by-lionsgate">
-    <title lang="pt">19:16 - 19:41</title>
-    <desc lang="pt">Horário/Status: Baking Spirits Bright</desc>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="real-housewives-vault">
+    <title lang="pt">19:43 - 20:06</title>
+    <desc lang="pt">Horário/Status: Ladies of the &amp;#x27;80s: A Divas Christmas</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="nashville">
-    <title lang="pt">Faltam 62 min</title>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="murdoch-mysteries-2">
+    <title lang="pt">Faltam 23 min</title>
+    <desc lang="pt">Horário/Status: Reba McEntire&amp;#x27;s Christmas in Tune</desc>
+  </programme>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="filmrise-british-tv">
+    <title lang="pt">19:32 - 21:15</title>
     <desc lang="pt">Horário/Status: The Great Christmas Light Fight</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="electric-now">
-    <title lang="pt">Faltam 45 min</title>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="generation-drama">
+    <title lang="pt">Faltam 25 min</title>
     <desc lang="pt">Horário/Status: The Great Christmas Light Fight</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="bravo-vault">
-    <title lang="pt">19:15 - 20:06</title>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="nip-tuck">
+    <title lang="pt">19:33 - 19:55</title>
+    <desc lang="pt">Horário/Status: The Great Christmas Light Fight</desc>
+  </programme>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="hersphere-by-lionsgate">
+    <title lang="pt">19:55 - 20:46</title>
     <desc lang="pt">Horário/Status: Canal de TV ao vivo favorito</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="ebony-tv-by-lionsgate">
-    <title lang="pt">My Blue Heaven</title>
-    <desc lang="pt">Horário/Status: Faltam 18 min</desc>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="nashville">
+    <title lang="pt">Jackie Chan&amp;#x27;s First Strike</title>
+    <desc lang="pt">Horário/Status: Faltam 52 min</desc>
   </programme>
-  <programme start="20261202184900 +0000" stop="20261202204000 +0000" channel="designated-survivor">
-    <title lang="pt">Hooper</title>
-    <desc lang="pt">Horário/Status: 18:49 - 20:40</desc>
-  </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="crime-thrillher">
-    <title lang="pt">Holiday hits and festivities</title>
-    <desc lang="pt">Horário/Status: Faltam 29 min</desc>
-  </programme>
-  <programme start="20261202190000 +0000" stop="20261202200000 +0000" channel="silent-witnessornew-tricks">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="electric-now">
     <title lang="pt">Stingray Holidayscapes</title>
-    <desc lang="pt">Horário/Status: 19:00 - 20:00</desc>
+    <desc lang="pt">Horário/Status: Faltam 51 min</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="the-doctor-blake-mysteries">
-    <title lang="pt">Don Dada</title>
-    <desc lang="pt">Horário/Status: Faltam 87 min</desc>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="bravo-vault">
+    <title lang="pt">Crush</title>
+    <desc lang="pt">Horário/Status: Faltam 50 min</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="lawless">
+  <programme start="20261203195900 +0000" stop="20261203214400 +0000" channel="ebony-tv-by-lionsgate">
+    <title lang="pt">His Masterpiece</title>
+    <desc lang="pt">Horário/Status: 19:59 - 21:44</desc>
+  </programme>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="designated-survivor">
     <title lang="pt">Baywatch</title>
-    <desc lang="pt">Horário/Status: Faltam 6 min</desc>
+    <desc lang="pt">Horário/Status: Faltam 9 min</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="rookie-blue-2">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="crime-thrillher">
     <title lang="pt">Novo</title>
     <desc lang="pt">Horário/Status: Baywatch</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="lionsgate-network">
-    <title lang="pt">18:37 - 19:27</title>
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="silent-witnessornew-tricks">
+    <title lang="pt">19:18 - 20:08</title>
     <desc lang="pt">Horário/Status: Novo</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="pulse">
-    <title lang="pt">Novo</title>
-    <desc lang="pt">Horário/Status: Baywatch</desc>
-  </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="the-graham-norton-show">
-    <title lang="pt">19:27 - 20:17</title>
-    <desc lang="pt">Horário/Status: Novo</desc>
-  </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="eastenders">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="the-doctor-blake-mysteries">
     <title lang="pt">Novo</title>
     <desc lang="pt">Horário/Status: Canal de TV ao vivo favorito</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="filmrise-drama">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="lawless">
     <title lang="pt">Canal de TV ao vivo favorito</title>
     <desc lang="pt">Horário/Status: Canal de TV ao vivo favorito</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="allblk-gems">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="rookie-blue-2">
     <title lang="pt">Canal de TV ao vivo favorito</title>
     <desc lang="pt">Horário/Status: Canal de TV ao vivo favorito</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="a-touch-of-frost">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="lionsgate-network">
     <title lang="pt">Canal de TV ao vivo favorito</title>
     <desc lang="pt">Horário/Status: Canal de TV ao vivo favorito</desc>
   </programme>
-  <programme start="20261202003049 +0000" stop="20261202043049 +0000" channel="prime-suspect">
+  <programme start="20261203010853 +0000" stop="20261203050853 +0000" channel="pulse">
     <title lang="pt">Canal de TV ao vivo favorito</title>
     <desc lang="pt">Horário/Status: Canal de TV ao vivo favorito</desc>
   </programme>
